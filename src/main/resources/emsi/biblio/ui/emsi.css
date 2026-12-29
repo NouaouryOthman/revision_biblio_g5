@@ -1,0 +1,16 @@
+.bandeau {
+    -fx-background-color: #0C8E36;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 12;
+}
+.button {
+    -fx-background-color: #0C8E36;
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+}
+.button:hover    { -fx-background-color: #0A7A2E; }
+.table-view .column-header { -fx-background-color: #E3F2E8; }
+.table-row-cell:selected   { -fx-background-color: #A7D6B7; }
+.table-row-cell:selected .table-cell { -fx-text-fill: black; }
